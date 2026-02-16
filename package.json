@@ -1,0 +1,15 @@
+{
+  "name": "discord-n8n-listener",
+  "version": "1.0.0",
+  "description": "Discord bot listener forwarding messages to n8n webhook",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5"
+  }
+}
